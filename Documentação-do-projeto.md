@@ -1,6 +1,6 @@
 [01. Declaração do Escopo.pdf](https://github.com/Raphael12Rapha1/Projeto-de-software-da-lanchonete/files/8209013/01.Declaracao.do.Escopo.pdf)
 
-[02. Integrantes do Projeto.pdf](https://github.com/Raphael12Rapha1/Projeto-de-software-da-lanchonete/files/8209017/02.Integrantes.do.Projeto.pdf)
+[02. Integrantes do Projeto.pdf](https://github.com/Raphael12Rapha1/Projeto-de-software-da-lanchonete/files/8210696/02.Integrantes.do.Projeto.pdf)
 
 [03. Regras de Comunicação.pdf](https://github.com/Raphael12Rapha1/Projeto-de-software-da-lanchonete/files/8209018/03.Regras.de.Comunicacao.pdf)
 
